@@ -1,0 +1,107 @@
+name: Refresh profile stats
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 */6 * * *'
+  push:
+    branches: [main]
+    paths: ['.github/workflows/profile-stats.yml']
+permissions:
+  contents: write
+concurrency: profile-stats
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build profile from GitHub data
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY'
+          import subprocess, json, datetime as dt, collections, html
+          from pathlib import Path
+          from xml.etree import ElementTree
+          query = """query { user(login:"nagnitin"){
+            followers{totalCount}
+            pullRequests(first:1){totalCount}
+            issues(first:1){totalCount}
+            contributionsCollection{
+              totalCommitContributions totalPullRequestReviewContributions
+              restrictedContributionsCount
+              contributionCalendar{totalContributions weeks{contributionDays{date contributionCount}}}
+            }
+            repositories(first:100,ownerAffiliations:OWNER,privacy:PUBLIC,isFork:false){
+              pageInfo{hasNextPage}
+              nodes{stargazerCount languages(first:50,orderBy:{field:SIZE,direction:DESC}){
+                edges{size node{name}}
+              }}
+            }
+          }}"""
+          data=json.loads(subprocess.check_output(['gh','api','graphql','-f','query='+query]))
+          u=data['data']['user']
+          repos=u['repositories']
+          assert not repos['pageInfo']['hasNextPage']
+          c=u['contributionsCollection']
+          cal=c['contributionCalendar']
+          stars=sum(r['stargazerCount'] for r in repos['nodes'])
+          langs=collections.Counter()
+          for r in repos['nodes']:
+              for edge in r['languages']['edges']:
+                  langs[edge['node']['name']]+=edge['size']
+          days=[d['contributionCount'] for w in cal['weeks'] for d in w['contributionDays']]
+          active=sum(n>0 for n in days)
+          best=run=0
+          for n in days:
+              run=run+1 if n else 0
+              best=max(best,run)
+          commits=c['totalCommitContributions']
+          prs=u['pullRequests']['totalCount']
+          issues=u['issues']['totalCount']
+          reviews=c['totalPullRequestReviewContributions']
+          followers=u['followers']['totalCount']
+          # Estimate using github-readme-stats calculateRank.js weights.
+          score=(2*2**(-commits/250)+3*2**(-prs/50)+2**(-issues/25)+2**(-reviews/2)
+                 +200/(stars+50)+10/(followers+10))*100/12
+          grade=next(g for t,g in zip([1,12.5,25,37.5,50,62.5,75,87.5,101],
+                    'S A+ A A- B+ B B- C+ C'.split()) if score<=t)
+          svg=['<svg xmlns="http://www.w3.org/2000/svg" width="600" height="620" viewBox="0 0 600 620">',
+               '<rect width="600" height="620" rx="20" fill="#101925"/>']
+          def label(x,y,s,size=19,color='#e9f1fb',weight=500,anchor='start'):
+              svg.append(f'<text x="{x}" y="{y}" font-family="DejaVu Sans,sans-serif" font-size="{size}" font-weight="{weight}" text-anchor="{anchor}" fill="{color}">{html.escape(str(s))}</text>')
+          mint='#69e4bf'
+          muted='#b5c7df'
+          label(26,43,'GitHub activity',29,mint,700)
+          label(574,42,'Est. rank  '+grade,21,muted,600,'end')
+          label(26,79,'Past year',19,muted)
+          def row(y,items):
+              for x,(title,value) in zip([26,218,410],items):
+                  label(x,y,f'{value:,}',32,'#ffffff',700)
+                  label(x,y+26,title,18,muted)
+          row(121,[('Contributions',cal['totalContributions']),('Active days',active),('Best streak (d)',best)])
+          row(191,[('Commits',commits),('PR reviews',reviews),('Private / hidden',c['restrictedContributionsCount'])])
+          label(26,262,'Public profile',21,mint,700)
+          row(305,[('Stars earned',stars),('Pull requests',prs),('Issues',issues)])
+          label(26,382,'Languages by code size',21,mint,700)
+          palette=['#69e4bf','#8ab8ff','#c6a2ff','#ffb575','#f48fac']
+          for i,(name,count) in enumerate(langs.most_common(5)):
+              y=415+33*i
+              share=count/langs.total()
+              label(26,y,name[:19],17)
+              svg.append(f'<rect x="235" y="{y-12}" width="245" height="10" rx="5" fill="#27384c"/>')
+              svg.append(f'<rect x="235" y="{y-12}" width="{245*share:.2f}" height="10" rx="5" fill="{palette[i]}"/>')
+              label(574,y,f'{share:.2%}',17,muted,500,'end')
+          stamp=dt.datetime.now(dt.timezone(dt.timedelta(hours=5,minutes=30)))
+          label(26,594,stamp.strftime('Updated %d %b %Y, %H:%M IST'),17,muted)
+          svg.append('</svg>')
+          result='\n'.join(svg)
+          ElementTree.fromstring(result)
+          Path('profile-stats.svg').write_text(result)
+          PY
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add profile-stats.svg
+          git diff --cached --quiet && exit 0
+          git commit -m 'Refresh GitHub profile metrics'
+          git push origin HEAD:main
