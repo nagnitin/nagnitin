@@ -36,11 +36,7 @@
 
 <h3 align="left">Support:</h3>
 <p><a href="https://www.buymeacoffee.com/nagnitin"> <img align="left" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="nagnitin" /></a></p><br><br>
-<p></p>
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=nagnitin" alt="nagnitin" /></a> </p>
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=nagnitin&show_icons=true&locale=en&layout=compact" alt="nagnitin" /></p>
+[![GitHub activity, public profile totals and language breakdown](./profile-stats.svg)](https://github.com/nagnitin/nagnitin/actions/workflows/profile-stats.yml)
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=nagnitin&show_icons=true&locale=en" alt="nagnitin" /></p>
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=nagnitin&" alt="nagnitin" /></p>
+<sub>Updated every six hours from GitHub. Calendar totals and streaks include synthetic graph experiments. Languages and stars cover public, non-fork repositories. Rank is an estimate using the <a href="https://github.com/anuraghazra/github-readme-stats/blob/master/src/calculateRank.js">GitHub Readme Stats formula</a>.</sub>
