@@ -104,4 +104,5 @@ jobs:
           git add profile-stats.svg
           git diff --cached --quiet && exit 0
           git commit -m 'Refresh GitHub profile metrics'
+          git pull --rebase origin main
           git push origin HEAD:main
