@@ -34,9 +34,7 @@ jobs:
             }
             repositories(first:100,ownerAffiliations:OWNER,privacy:PUBLIC,isFork:false){
               pageInfo{hasNextPage}
-              nodes{stargazerCount languages(first:50,orderBy:{field:SIZE,direction:DESC}){
-                edges{size node{name}}
-              }}
+              nodes{stargazerCount primaryLanguage{name}}
             }
           }}"""
           data=json.loads(subprocess.check_output(['gh','api','graphql','-f','query='+query]))
@@ -46,10 +44,11 @@ jobs:
           c=u['contributionsCollection']
           cal=c['contributionCalendar']
           stars=sum(r['stargazerCount'] for r in repos['nodes'])
-          langs=collections.Counter()
-          for r in repos['nodes']:
-              for edge in r['languages']['edges']:
-                  langs[edge['node']['name']]+=edge['size']
+          langs=collections.Counter(
+              r['primaryLanguage']['name'] for r in repos['nodes'] if r['primaryLanguage']
+          )
+          assert langs, 'No primary languages returned'
+          ranked=sorted(langs.items(), key=lambda item: (-item[1], item[0]))
           days=[d['contributionCount'] for w in cal['weeks'] for d in w['contributionDays']]
           active=sum(n>0 for n in days)
           best=run=0
@@ -83,15 +82,15 @@ jobs:
           row(191,[('Commits',commits),('PR reviews',reviews),('Private / hidden',c['restrictedContributionsCount'])])
           label(26,262,'Public profile',21,mint,700)
           row(305,[('Stars earned',stars),('Pull requests',prs),('Issues',issues)])
-          label(26,382,'Languages by code size',21,mint,700)
+          label(26,382,f'Top languages by project ({langs.total()} repos)',21,mint,700)
           palette=['#69e4bf','#8ab8ff','#c6a2ff','#ffb575','#f48fac']
-          for i,(name,count) in enumerate(langs.most_common(5)):
+          for i,(name,count) in enumerate(ranked[:5]):
               y=415+33*i
               share=count/langs.total()
               label(26,y,name[:19],17)
               svg.append(f'<rect x="235" y="{y-12}" width="245" height="10" rx="5" fill="#27384c"/>')
               svg.append(f'<rect x="235" y="{y-12}" width="{245*share:.2f}" height="10" rx="5" fill="{palette[i]}"/>')
-              label(574,y,f'{share:.2%}',17,muted,500,'end')
+              label(574,y,f'{share:.1%}',17,muted,500,'end')
           stamp=dt.datetime.now(dt.timezone(dt.timedelta(hours=5,minutes=30)))
           label(26,594,stamp.strftime('Updated %d %b %Y, %H:%M IST'),17,muted)
           svg.append('</svg>')
