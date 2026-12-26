@@ -31,9 +31,9 @@ I study Electronics and Communication Engineering at Gauhati University. I build
 <h3 align="center">Selected projects</h3>
 
 <p align="center">
-  <a href="https://github.com/nagnitin/CircuitScope"><img width="256" src="./profile/circuitscope.svg" alt="CircuitScope. How does GPT-2 choose the right name in a sentence?" /></a>
-  <a href="https://github.com/nagnitin/Production-Grade-Agentic-RAG"><img width="256" src="./profile/rag.svg" alt="Agentic RAG. Answer questions across documents with keyword and vector search." /></a>
-  <a href="https://github.com/nagnitin/32-Bit-Pipelined-FPGA-Microcontroller-SoC"><img width="256" src="./profile/fpga.svg" alt="32-bit FPGA CPU. A five-stage processor with timers, interrupts and serial interfaces." /></a>
+  <a href="https://github.com/nagnitin/RIS_Channel_Estimation_MIMO"><img width="256" src="./profile/ris-mimo.svg" alt="RIS-MIMO. With 100 samples, transfer learning cut channel NMSE by 8.86 dB." /></a>
+  <a href="https://github.com/nagnitin/CARVE"><img width="256" src="./profile/carve.svg" alt="CARVE. Measured artery wall thickness on 432 carotid ultrasound scans." /></a>
+  <a href="https://github.com/nagnitin/CircuitScope"><img width="256" src="./profile/circuitscope.svg" alt="CircuitScope. Traced how GPT-2 picks names across 144 heads and 1,000 prompts." /></a>
 </p>
 
 <h3 align="center">My motto</h3>
