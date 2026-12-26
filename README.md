@@ -28,7 +28,10 @@
 <a href="https://www.hackerrank.com/profile/nitin_rn_nag" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="nitin-rn-nag" height="30" width="40" /></a>
 <a href="https://www.geeksforgeeks.org/user/nagnitin/" target="blank"><img align="center" src="https://github.com/user-attachments/assets/e0e92b3d-caf4-44ef-b5e2-850c19ced5a7" alt="nagnitin" height="30" width="40" /></a>
 </p>
-<p align="center"><code>eat(); sleep(); code(); repeat();</code></p>
+<h3 align="center">My Motto:</h3>
+<p align="center">
+  <img src="https://media1.tenor.com/m/_DOBjnGspYAAAAAC/code-coding.gif" width="400" alt="Eat, sleep, code, repeat" />
+</p>
 
 <h3 align="center">Languages and tools</h3>
 
