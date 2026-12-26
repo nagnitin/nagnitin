@@ -16,10 +16,13 @@ I study Electronics and Communication Engineering at Gauhati University. I build
 - [Agentic RAG](https://github.com/nagnitin/Production-Grade-Agentic-RAG) combines keyword and vector search to answer questions across documents.
 - [32-bit FPGA microcontroller](https://github.com/nagnitin/32-Bit-Pipelined-FPGA-Microcontroller-SoC) implements a five-stage CPU with timers and serial interfaces.
 
-<br clear="both" />
+**What I’m learning**
 
-<p align="center">I’m learning DevOps, Swift and Web3.</p>
-<p align="center"><em>My first name is a palindrome. Try reading it backwards!</em></p>
+I’m exploring DevOps, Swift and Web3.
+
+*My first name is a palindrome. Try reading it backwards!*
+
+<br clear="both" />
 
 <h3 align="center">Connect with me</h3>
 
