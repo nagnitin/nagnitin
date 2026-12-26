@@ -5,12 +5,12 @@
 <p align="center"><strong>Software engineer &nbsp; · &nbsp; AI and full-stack development &nbsp; · &nbsp; 7× hackathon winner</strong></p>
 
 <p align="center">
-  <a href="mailto:nitin.rn.nag@gmail.com">Email</a> &nbsp; · &nbsp;
-  <a href="https://linkedin.com/in/nitin-ranjan-nag">LinkedIn</a> &nbsp; · &nbsp;
-  <a href="https://twitter.com/nitinnnn__">X</a> &nbsp; · &nbsp;
-  <a href="https://instagram.com/nitinnnn.__">Instagram</a> &nbsp; · &nbsp;
-  <a href="https://www.hackerrank.com/profile/nitin_rn_nag">HackerRank</a> &nbsp; · &nbsp;
-  <a href="https://www.geeksforgeeks.org/user/nagnitin/">GeeksforGeeks</a>
+  <a href="mailto:nitin.rn.nag@gmail.com"><img src="./profile/social/gmail.svg" height="40" alt="Email" /></a>
+  <a href="https://linkedin.com/in/nitin-ranjan-nag"><img src="./profile/social/linkedin.svg" height="40" alt="LinkedIn" /></a>
+  <a href="https://twitter.com/nitinnnn__"><img src="./profile/social/x.svg" height="40" alt="X" /></a>
+  <a href="https://instagram.com/nitinnnn.__"><img src="./profile/social/instagram.svg" height="40" alt="Instagram" /></a>
+  <a href="https://www.hackerrank.com/profile/nitin_rn_nag"><img src="./profile/social/hackerrank.svg" height="40" alt="HackerRank" /></a>
+  <a href="https://www.geeksforgeeks.org/user/nagnitin/"><img src="./profile/social/geeksforgeeks.svg" height="40" alt="GeeksforGeeks" /></a>
 </p>
 
 <img align="right" alt = "Coding" width="27%" src="https://media4.giphy.com/media/bGgsc5mWoryfgKBx1u/200w.gif?cid=6c09b952qmoqzuumbp7jz8lgagsohg0duf7twwvtq4ca8vul&ep=v1_gifs_search&rid=200w.gif&ct=g">
@@ -19,8 +19,8 @@
 
 I study Electronics and Communication Engineering at Gauhati University. I build AI applications in Python and design processors in Verilog.
 
-**Building** &nbsp; A virtual interview platform  
-**Learning** &nbsp; DevOps, Swift and Web3
+**Building** &nbsp; [FedStream](https://github.com/nagnitin/FedStream) for mobile video and [Agentic RAG](https://github.com/nagnitin/Production-Grade-Agentic-RAG) for document search.  
+**Learning** &nbsp; Federated training on phones and [transfer learning for wireless channels](https://github.com/nagnitin/RIS_Channel_Estimation_MIMO).
 
 *My first name is a palindrome. Try reading it backwards!*
 
