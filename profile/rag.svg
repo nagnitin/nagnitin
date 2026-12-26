@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="264" height="154" viewBox="0 0 264 154" font-family="Segoe UI,Arial,sans-serif">
+  <title>Agentic RAG</title>
+  <rect width="264" height="154" rx="15" fill="#101925"/>
+  <text x="16" y="25" font-size="11" letter-spacing="1.1" font-weight="700" fill="#8ab8ff">INFORMATION RETRIEVAL</text>
+  <path d="M235 29l11-11m-10 0h10v10" fill="none" stroke="#8ab8ff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="16" y="55" font-size="21" font-weight="700" fill="#fff">Agentic RAG</text>
+  <g font-size="13.5" fill="#d2dfef">
+    <text x="16" y="80">Answer questions across documents</text>
+    <text x="16" y="99">with keyword and vector search.</text>
+  </g>
+  <path d="M16 115H248" stroke="#293a4c"/>
+  <text x="16" y="138" font-size="13" fill="#8ab8ff">LangGraph · Qdrant</text>
+</svg>

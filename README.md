@@ -1,43 +1,44 @@
 [![MasterHead](https://user-images.githubusercontent.com/86270481/214122618-1bf43327-cdef-456e-81fe-fc71a9070c07.gif)](nagnitin.io)
 
-<h1 align="center">Hi 👋, I'm Nitin Ranjan Nag</h1>
-<p align="center"><strong>Software engineer · AI systems · Full-stack development · 7× hackathon winner</strong></p>
-<p align="center"> <img src="https://komarev.com/ghpvc/?username=nagnitin&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" /> </p>
+<h1 align="center">Hi, I’m Nitin Ranjan Nag 👋</h1>
 
-<h3 align="center">About me</h3>
+<p align="center"><strong>Software engineer &nbsp; · &nbsp; AI and full-stack development &nbsp; · &nbsp; 7× hackathon winner</strong></p>
 
-<img align="right" alt = "Coding" width="400" src="https://media4.giphy.com/media/bGgsc5mWoryfgKBx1u/200w.gif?cid=6c09b952qmoqzuumbp7jz8lgagsohg0duf7twwvtq4ca8vul&ep=v1_gifs_search&rid=200w.gif&ct=g">
+<p align="center">
+  <a href="mailto:nitin.rn.nag@gmail.com">Email</a> &nbsp; · &nbsp;
+  <a href="https://linkedin.com/in/nitin-ranjan-nag">LinkedIn</a> &nbsp; · &nbsp;
+  <a href="https://twitter.com/nitinnnn__">X</a> &nbsp; · &nbsp;
+  <a href="https://instagram.com/nitinnnn.__">Instagram</a> &nbsp; · &nbsp;
+  <a href="https://www.hackerrank.com/profile/nitin_rn_nag">HackerRank</a> &nbsp; · &nbsp;
+  <a href="https://www.geeksforgeeks.org/user/nagnitin/">GeeksforGeeks</a>
+</p>
 
-I study Electronics and Communication Engineering at Gauhati University. I build AI applications in Python and design digital circuits in Verilog. I’m also working on a virtual interview platform.
+<img align="right" alt = "Coding" width="27%" src="https://media4.giphy.com/media/bGgsc5mWoryfgKBx1u/200w.gif?cid=6c09b952qmoqzuumbp7jz8lgagsohg0duf7twwvtq4ca8vul&ep=v1_gifs_search&rid=200w.gif&ct=g">
 
-**Selected projects**
+### About me
 
-- [CircuitScope](https://github.com/nagnitin/CircuitScope) traces how GPT-2 picks the right name in a sentence.
-- [Agentic RAG](https://github.com/nagnitin/Production-Grade-Agentic-RAG) combines keyword and vector search to answer questions across documents.
-- [32-bit FPGA microcontroller](https://github.com/nagnitin/32-Bit-Pipelined-FPGA-Microcontroller-SoC) implements a five-stage CPU with timers and serial interfaces.
+I study Electronics and Communication Engineering at Gauhati University. I build AI applications in Python and design processors in Verilog.
 
-**What I’m learning**
-
-I’m exploring DevOps, Swift and Web3.
+**Building** &nbsp; A virtual interview platform  
+**Learning** &nbsp; DevOps, Swift and Web3
 
 *My first name is a palindrome. Try reading it backwards!*
 
+<img src="https://komarev.com/ghpvc/?username=nagnitin&label=Profile%20views&color=197969&style=flat" alt="Profile views" />
+
 <br clear="both" />
 
-<h3 align="center">Connect with me</h3>
+<h3 align="center">Selected projects</h3>
 
 <p align="center">
-<a href="https://twitter.com/nitinnnn__" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="nitinnnn__" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/nitin-ranjan-nag" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="nitin-ranjan-nag" height="30" width="40" /></a>
-<a href="https://instagram.com/nitinnnn.__" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="nitinnnn.__" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/profile/nitin_rn_nag" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="nitin-rn-nag" height="30" width="40" /></a>
-<a href="https://www.geeksforgeeks.org/user/nagnitin/" target="blank"><img align="center" src="https://github.com/user-attachments/assets/e0e92b3d-caf4-44ef-b5e2-850c19ced5a7" alt="nagnitin" height="30" width="40" /></a>
+  <a href="https://github.com/nagnitin/CircuitScope"><img width="256" src="./profile/circuitscope.svg" alt="CircuitScope. How does GPT-2 choose the right name in a sentence?" /></a>
+  <a href="https://github.com/nagnitin/Production-Grade-Agentic-RAG"><img width="256" src="./profile/rag.svg" alt="Agentic RAG. Answer questions across documents with keyword and vector search." /></a>
+  <a href="https://github.com/nagnitin/32-Bit-Pipelined-FPGA-Microcontroller-SoC"><img width="256" src="./profile/fpga.svg" alt="32-bit FPGA CPU. A five-stage processor with timers, interrupts and serial interfaces." /></a>
 </p>
-<p align="center"><a href="mailto:nitin.rn.nag@gmail.com">nitin.rn.nag@gmail.com</a></p>
 
 <h3 align="center">My motto</h3>
 <p align="center">
-  <img src="https://media1.tenor.com/m/_DOBjnGspYAAAAAC/code-coding.gif" width="320" alt="Eat, sleep, code, repeat" />
+  <img src="https://media1.tenor.com/m/_DOBjnGspYAAAAAC/code-coding.gif" width="240" alt="Eat, sleep, code, repeat" />
 </p>
 
 <h3 align="center">Languages and tools</h3>
