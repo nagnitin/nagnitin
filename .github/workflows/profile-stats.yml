@@ -18,9 +18,10 @@ jobs:
       - name: Build profile from GitHub data
         env:
           GH_TOKEN: ${{ github.token }}
+          PROFILE_METADATA_TOKEN: ${{ secrets.PROFILE_METADATA_TOKEN }}
         run: |
           python3 - <<'PY'
-          import subprocess, json, datetime as dt, collections, html
+          import os, subprocess, json, datetime as dt, collections, html
           from pathlib import Path
           from xml.etree import ElementTree
           query = """query { user(login:"nagnitin"){
@@ -47,6 +48,40 @@ jobs:
           langs=collections.Counter(
               r['primaryLanguage']['name'] for r in repos['nodes'] if r['primaryLanguage']
           )
+          # Use only aggregate metadata. The repository token cannot see other private projects.
+          private_langs={'TypeScript':26,'HTML':1,'Python':1}
+          private_stars=1
+          source='Private repo snapshot: 26 Dec 2026'
+          token=os.environ.pop('PROFILE_METADATA_TOKEN','')
+          if token:
+              # Optional read-only metadata access, separate from the public calendar query.
+              q="""query($after:String){viewer{login repositories(first:100,after:$after,
+                  ownerAffiliations:OWNER,privacy:PRIVATE,isFork:false){
+                  pageInfo{hasNextPage endCursor}
+                  nodes{stargazerCount primaryLanguage{name}}
+              }}}"""
+              private_langs=collections.Counter()
+              private_stars=0
+              cursor=[]
+              while True:
+                  raw=subprocess.check_output(['gh','api','graphql','-f','query='+q,*cursor],
+                                              env={**os.environ,'GH_TOKEN':token})
+                  viewer=json.loads(raw)['data']['viewer']
+                  if viewer['login']!='nagnitin':
+                      raise ValueError('Expected the profile owner')
+                  page=viewer['repositories']
+                  for repo in page['nodes']:
+                      private_stars+=repo['stargazerCount']
+                      if repo['primaryLanguage']:
+                          private_langs[repo['primaryLanguage']['name']]+=1
+                  if not page['pageInfo']['hasNextPage']:
+                      break
+                  cursor=['-f','after='+page['pageInfo']['endCursor']]
+              if not private_langs:
+                  raise ValueError('Check private repository metadata access')
+              source='Public and private non-fork projects'
+          langs.update(private_langs)
+          stars+=private_stars
           assert langs, 'No primary languages returned'
           ranked=sorted(langs.items(), key=lambda item: (-item[1], item[0]))
           days=[d['contributionCount'] for w in cal['weeks'] for d in w['contributionDays']]
@@ -61,7 +96,9 @@ jobs:
           reviews=c['totalPullRequestReviewContributions']
           followers=u['followers']['totalCount']
           # Estimate using github-readme-stats calculateRank.js weights.
-          score=(2*2**(-commits/250)+3*2**(-prs/50)+2**(-issues/25)+2**(-reviews/2)
+          # The public token cannot break private contributions down by type.
+          activity=commits+c['restrictedContributionsCount']
+          score=(2*2**(-activity/250)+3*2**(-prs/50)+2**(-issues/25)+2**(-reviews/2)
                  +200/(stars+50)+10/(followers+10))*100/12
           grade=next(g for t,g in zip([1,12.5,25,37.5,50,62.5,75,87.5,101],
                     'S A+ A A- B+ B B- C+ C'.split()) if score<=t)
@@ -83,7 +120,7 @@ jobs:
                   label(x,y+21,title)
           row(137,[('Contributions',cal['totalContributions']),('Active days',active),('Best streak',f'{best:,} days' if best!=1 else '1 day')])
           row(199,[('Public commits',commits),('Public reviews',reviews),('Private activity',c['restrictedContributionsCount'])])
-          label(26,258,'Public profile',18,mint,700)
+          label(26,258,'Profile totals',18,mint,700)
           row(291,[('Stars earned',stars),('Pull requests',prs),('Issues',issues)])
           label(500,99,'Top languages',18,mint,700)
           label(834,99,f'{langs.total()} projects',15,anchor='end')
@@ -97,7 +134,7 @@ jobs:
               svg.append(f'<rect x="500" y="{y+9}" width="{334*share:.2f}" height="7" rx="3.5" fill="{palette[i]}"/>')
           stamp=dt.datetime.now(dt.timezone(dt.timedelta(hours=5,minutes=30)))
           label(26,355,stamp.strftime('Updated %d %b %Y, %H:%M IST'),14)
-          label(834,355,'One primary language per project',14,anchor='end')
+          label(834,355,source,14,anchor='end')
           svg.append('</svg>')
           result='\n'.join(svg)
           ElementTree.fromstring(result)
