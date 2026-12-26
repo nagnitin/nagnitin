@@ -37,6 +37,8 @@
 <h3 align="left">Support:</h3>
 <p><a href="https://www.buymeacoffee.com/nagnitin"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="nagnitin" /></a></p>
 
-[![GitHub activity, public profile totals and language breakdown](./profile-stats.svg)](https://github.com/nagnitin/nagnitin/actions/workflows/profile-stats.yml)
+[![GitHub activity, profile totals and language breakdown](./profile-stats.svg)](https://github.com/nagnitin/nagnitin/actions/workflows/profile-stats.yml)
 
-<sub>Updated every six hours from GitHub. Calendar totals and streaks include synthetic graph experiments. Languages and stars cover public, non-fork repositories. Rank is an estimate using the <a href="https://github.com/anuraghazra/github-readme-stats/blob/master/src/calculateRank.js">GitHub Readme Stats formula</a>.</sub>
+<sub>Languages and stars cover owned public and private non-fork repositories. Each project with a primary language counts once. Private repository metadata uses the snapshot dated on the card. Public metrics and anonymized contributions refresh every six hours.</sub>
+
+<sub>The estimated rank adapts the <a href="https://github.com/anuraghazra/github-readme-stats/blob/master/src/calculateRank.js">GitHub Readme Stats formula</a> by weighting anonymized private contributions alongside public commits. Private activity includes several contribution types. Calendar totals, streaks and rank include synthetic graph experiments.</sub>
