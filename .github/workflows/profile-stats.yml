@@ -75,12 +75,14 @@ jobs:
           svg.append('<rect x="694" y="16" width="140" height="33" rx="16" fill="#19393d"/>')
           label(764,38,'Est. rank  '+grade,16,mint,700,'middle')
           label(26,99,'Past year',18,mint,700)
+          if c['restrictedContributionsCount']:
+              label(448,99,'Includes private activity',14,anchor='end')
           def row(y,items):
               for x,(title,value) in zip([26,178,322],items):
                   label(x,y,f'{value:,}' if isinstance(value,int) else value,26,'#ffffff',700)
                   label(x,y+21,title)
           row(137,[('Contributions',cal['totalContributions']),('Active days',active),('Best streak',f'{best:,} days' if best!=1 else '1 day')])
-          row(199,[('Commits',commits),('PR reviews',reviews),('Private / hidden',c['restrictedContributionsCount'])])
+          row(199,[('Public commits',commits),('Public reviews',reviews),('Private activity',c['restrictedContributionsCount'])])
           label(26,258,'Public profile',18,mint,700)
           row(291,[('Stars earned',stars),('Pull requests',prs),('Issues',issues)])
           label(500,99,'Top languages',18,mint,700)
