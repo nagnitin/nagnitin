@@ -36,6 +36,12 @@ I study Electronics and Communication Engineering at Gauhati University. I build
   <a href="https://github.com/nagnitin/CircuitScope"><img width="256" src="./profile/circuitscope.svg" alt="CircuitScope. Traced how GPT-2 picks names across 144 heads and 1,000 prompts." /></a>
 </p>
 
+<p align="center">
+  <a href="https://github.com/nagnitin/Production-Grade-Agentic-RAG"><img width="256" src="./profile/rag.svg" alt="Agentic RAG. Answer questions across documents with keyword and vector search." /></a>
+  <a href="https://github.com/nagnitin/FedStream"><img width="256" src="./profile/fedstream.svg" alt="FedStream. Compared 21 methods for predicting mobile network throughput." /></a>
+  <a href="https://github.com/nagnitin/32-Bit-Pipelined-FPGA-Microcontroller-SoC"><img width="256" src="./profile/fpga.svg" alt="32-bit FPGA microcontroller. A five-stage processor with timers, interrupts and serial interfaces." /></a>
+</p>
+
 <h3 align="center">My motto</h3>
 <p align="center">
   <img src="https://media1.tenor.com/m/_DOBjnGspYAAAAAC/code-coding.gif" width="240" alt="Eat, sleep, code, repeat" />
