@@ -1,47 +1,51 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="600" height="620" viewBox="0 0 600 620">
-<rect width="600" height="620" rx="20" fill="#101925"/>
-<text x="26" y="43" font-family="DejaVu Sans,sans-serif" font-size="29" font-weight="700" text-anchor="start" fill="#69e4bf">GitHub activity</text>
-<text x="574" y="42" font-family="DejaVu Sans,sans-serif" font-size="21" font-weight="600" text-anchor="end" fill="#b5c7df">Est. rank  B</text>
-<text x="26" y="79" font-family="DejaVu Sans,sans-serif" font-size="19" font-weight="500" text-anchor="start" fill="#b5c7df">Past year</text>
-<text x="26" y="121" font-family="DejaVu Sans,sans-serif" font-size="32" font-weight="700" text-anchor="start" fill="#ffffff">2,027</text>
-<text x="26" y="147" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="500" text-anchor="start" fill="#b5c7df">Contributions</text>
-<text x="218" y="121" font-family="DejaVu Sans,sans-serif" font-size="32" font-weight="700" text-anchor="start" fill="#ffffff">305</text>
-<text x="218" y="147" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="500" text-anchor="start" fill="#b5c7df">Active days</text>
-<text x="410" y="121" font-family="DejaVu Sans,sans-serif" font-size="32" font-weight="700" text-anchor="start" fill="#ffffff">291</text>
-<text x="410" y="147" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="500" text-anchor="start" fill="#b5c7df">Best streak (d)</text>
-<text x="26" y="191" font-family="DejaVu Sans,sans-serif" font-size="32" font-weight="700" text-anchor="start" fill="#ffffff">319</text>
-<text x="26" y="217" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="500" text-anchor="start" fill="#b5c7df">Commits</text>
-<text x="218" y="191" font-family="DejaVu Sans,sans-serif" font-size="32" font-weight="700" text-anchor="start" fill="#ffffff">0</text>
-<text x="218" y="217" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="500" text-anchor="start" fill="#b5c7df">PR reviews</text>
-<text x="410" y="191" font-family="DejaVu Sans,sans-serif" font-size="32" font-weight="700" text-anchor="start" fill="#ffffff">1,682</text>
-<text x="410" y="217" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="500" text-anchor="start" fill="#b5c7df">Private / hidden</text>
-<text x="26" y="262" font-family="DejaVu Sans,sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#69e4bf">Public profile</text>
-<text x="26" y="305" font-family="DejaVu Sans,sans-serif" font-size="32" font-weight="700" text-anchor="start" fill="#ffffff">82</text>
-<text x="26" y="331" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="500" text-anchor="start" fill="#b5c7df">Stars earned</text>
-<text x="218" y="305" font-family="DejaVu Sans,sans-serif" font-size="32" font-weight="700" text-anchor="start" fill="#ffffff">11</text>
-<text x="218" y="331" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="500" text-anchor="start" fill="#b5c7df">Pull requests</text>
-<text x="410" y="305" font-family="DejaVu Sans,sans-serif" font-size="32" font-weight="700" text-anchor="start" fill="#ffffff">1</text>
-<text x="410" y="331" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="500" text-anchor="start" fill="#b5c7df">Issues</text>
-<text x="26" y="382" font-family="DejaVu Sans,sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#69e4bf">Top languages by project (49 repos)</text>
-<text x="26" y="415" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="500" text-anchor="start" fill="#e9f1fb">TypeScript</text>
-<rect x="235" y="403" width="245" height="10" rx="5" fill="#27384c"/>
-<rect x="235" y="403" width="60.00" height="10" rx="5" fill="#69e4bf"/>
-<text x="574" y="415" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="500" text-anchor="end" fill="#b5c7df">24.5%</text>
-<text x="26" y="448" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="500" text-anchor="start" fill="#e9f1fb">JavaScript</text>
-<rect x="235" y="436" width="245" height="10" rx="5" fill="#27384c"/>
-<rect x="235" y="436" width="40.00" height="10" rx="5" fill="#8ab8ff"/>
-<text x="574" y="448" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="500" text-anchor="end" fill="#b5c7df">16.3%</text>
-<text x="26" y="481" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="500" text-anchor="start" fill="#e9f1fb">HTML</text>
-<rect x="235" y="469" width="245" height="10" rx="5" fill="#27384c"/>
-<rect x="235" y="469" width="35.00" height="10" rx="5" fill="#c6a2ff"/>
-<text x="574" y="481" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="500" text-anchor="end" fill="#b5c7df">14.3%</text>
-<text x="26" y="514" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="500" text-anchor="start" fill="#e9f1fb">Python</text>
-<rect x="235" y="502" width="245" height="10" rx="5" fill="#27384c"/>
-<rect x="235" y="502" width="35.00" height="10" rx="5" fill="#ffb575"/>
-<text x="574" y="514" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="500" text-anchor="end" fill="#b5c7df">14.3%</text>
-<text x="26" y="547" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="500" text-anchor="start" fill="#e9f1fb">Jupyter Notebook</text>
-<rect x="235" y="535" width="245" height="10" rx="5" fill="#27384c"/>
-<rect x="235" y="535" width="30.00" height="10" rx="5" fill="#f48fac"/>
-<text x="574" y="547" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="500" text-anchor="end" fill="#b5c7df">12.2%</text>
-<text x="26" y="594" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="500" text-anchor="start" fill="#b5c7df">Updated 26 Dec 2026, 11:42 IST</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="372" viewBox="0 0 860 372">
+<rect width="860" height="372" rx="16" fill="#101925"/>
+<path d="M26 64H834 M474 84V308 M26 232H448 M26 328H834" stroke="#2a3d52"/>
+<text x="26" y="42" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="700" text-anchor="start" fill="#ffffff">GitHub activity</text>
+<rect x="694" y="16" width="140" height="33" rx="16" fill="#19393d"/>
+<text x="764" y="38" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#69e4bf">Est. rank  B</text>
+<text x="26" y="99" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#69e4bf">Past year</text>
+<text x="26" y="137" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="700" text-anchor="start" fill="#ffffff">348</text>
+<text x="26" y="158" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#b5c7df">Contributions</text>
+<text x="178" y="137" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="700" text-anchor="start" fill="#ffffff">55</text>
+<text x="178" y="158" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#b5c7df">Active days</text>
+<text x="322" y="137" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="700" text-anchor="start" fill="#ffffff">11 days</text>
+<text x="322" y="158" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#b5c7df">Best streak</text>
+<text x="26" y="199" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="700" text-anchor="start" fill="#ffffff">321</text>
+<text x="26" y="220" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#b5c7df">Commits</text>
+<text x="178" y="199" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="700" text-anchor="start" fill="#ffffff">0</text>
+<text x="178" y="220" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#b5c7df">PR reviews</text>
+<text x="322" y="199" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="700" text-anchor="start" fill="#ffffff">0</text>
+<text x="322" y="220" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#b5c7df">Private / hidden</text>
+<text x="26" y="258" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#69e4bf">Public profile</text>
+<text x="26" y="291" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="700" text-anchor="start" fill="#ffffff">82</text>
+<text x="26" y="312" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#b5c7df">Stars earned</text>
+<text x="178" y="291" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="700" text-anchor="start" fill="#ffffff">11</text>
+<text x="178" y="312" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#b5c7df">Pull requests</text>
+<text x="322" y="291" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="700" text-anchor="start" fill="#ffffff">1</text>
+<text x="322" y="312" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#b5c7df">Issues</text>
+<text x="500" y="99" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#69e4bf">Top languages</text>
+<text x="834" y="99" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="400" text-anchor="end" fill="#b5c7df">49 projects</text>
+<text x="500" y="128" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#edf4ff">TypeScript</text>
+<text x="834" y="128" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" text-anchor="end" fill="#b5c7df">24.5%</text>
+<rect x="500" y="137" width="334" height="7" rx="3.5" fill="#27384c"/>
+<rect x="500" y="137" width="81.80" height="7" rx="3.5" fill="#69e4bf"/>
+<text x="500" y="170" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#edf4ff">JavaScript</text>
+<text x="834" y="170" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" text-anchor="end" fill="#b5c7df">16.3%</text>
+<rect x="500" y="179" width="334" height="7" rx="3.5" fill="#27384c"/>
+<rect x="500" y="179" width="54.53" height="7" rx="3.5" fill="#8ab8ff"/>
+<text x="500" y="212" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#edf4ff">HTML</text>
+<text x="834" y="212" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" text-anchor="end" fill="#b5c7df">14.3%</text>
+<rect x="500" y="221" width="334" height="7" rx="3.5" fill="#27384c"/>
+<rect x="500" y="221" width="47.71" height="7" rx="3.5" fill="#c6a2ff"/>
+<text x="500" y="254" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#edf4ff">Python</text>
+<text x="834" y="254" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" text-anchor="end" fill="#b5c7df">14.3%</text>
+<rect x="500" y="263" width="334" height="7" rx="3.5" fill="#27384c"/>
+<rect x="500" y="263" width="47.71" height="7" rx="3.5" fill="#ffb575"/>
+<text x="500" y="296" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#edf4ff">Jupyter Notebook</text>
+<text x="834" y="296" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" text-anchor="end" fill="#b5c7df">12.2%</text>
+<rect x="500" y="305" width="334" height="7" rx="3.5" fill="#27384c"/>
+<rect x="500" y="305" width="40.90" height="7" rx="3.5" fill="#f48fac"/>
+<text x="26" y="355" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="400" text-anchor="start" fill="#b5c7df">Updated 26 Dec 2026, 15:57 IST</text>
+<text x="834" y="355" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="400" text-anchor="end" fill="#b5c7df">One primary language per project</text>
 </svg>
