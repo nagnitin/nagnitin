@@ -120,6 +120,7 @@ jobs:
           row(199,[('Public commits',commits),('Public reviews',reviews)])
           label(26,258,'Profile totals',18,mint,700)
           row(291,[('Stars earned',stars),('Pull requests',prs),('Issues',issues)])
+          svg.append(f'<g><title>Top languages by number of projects, counting one primary language per project across {langs.total()} projects</title>')
           label(500,99,'Top languages',18,mint,700)
           label(834,99,f'{langs.total()} projects',15,anchor='end')
           palette=['#69e4bf','#8ab8ff','#c6a2ff','#ffb575','#f48fac']
@@ -130,6 +131,7 @@ jobs:
               label(834,y,f'{share:.1%}',16,anchor='end')
               svg.append(f'<rect x="500" y="{y+9}" width="334" height="7" rx="3.5" fill="#27384c"/>')
               svg.append(f'<rect x="500" y="{y+9}" width="{334*share:.2f}" height="7" rx="3.5" fill="{palette[i]}"/>')
+          svg.append('</g>')
           stamp=dt.datetime.now(dt.timezone(dt.timedelta(hours=5,minutes=30)))
           label(26,355,stamp.strftime('Updated %d %b %Y, %H:%M IST'),14)
           label(834,355,source,14,anchor='end')
